@@ -1,4 +1,3 @@
-
 # Hi, I'm Isaac Mendez 👋
 
 ### IT Operations Professional | Aspiring AWS Cloud Engineer | Infrastructure Automation
@@ -22,6 +21,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 - High Availability and Disaster Recovery
 - Python Programming and IT Automation
 - Containerization and Application Deployment
+- Serverless Applications and Event-Driven Architecture
 - Infrastructure as Code (IaC)
 
 ### Upcoming Learning Objectives
@@ -57,7 +57,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 
 | Category | Technologies and Skills |
 | --- | --- |
-| Cloud Computing | AWS, IAM, EC2, VPC, S3, CloudFront, EBS, EFS, ECS, Fargate |
+| Cloud Computing | AWS, IAM, EC2, VPC, S3, CloudFront, EBS, EFS, ECS, Fargate, Lambda, Step Functions, API Gateway |
 | Networking | TCP/IP, DNS, DHCP, SNMP, Network Troubleshooting |
 | Operating Systems | Windows, Linux |
 | Programming and Automation | Python, PowerShell, Bash, AWS CLI |
@@ -72,7 +72,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 
 ### ☁️ AWS Cloud Architecture Portfolio
 
-A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, and containerization.
+A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, containerization, serverless computing, and event-driven architecture.
 
 **Completed Projects:**
 
