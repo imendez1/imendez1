@@ -84,6 +84,7 @@ A hands-on portfolio demonstrating practical implementations of AWS cloud archit
 - Project 06 – Amazon CloudFront Content Delivery and Caching
 - Project 07 – AWS Block and File Storage
 - Project 08 – AWS Container Deployment with ECS and Fargate
+- Project 09 – AWS Serverless Applications and Event-Driven Architecture
 
 **Certification Alignment:** AWS Certified Solutions Architect – Associate (SAA-C03)
 
