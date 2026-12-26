@@ -112,6 +112,29 @@ A hands-on portfolio of Python applications focused on IT automation, infrastruc
 
 🔗 [Explore Python IT Automation Portfolio](https://github.com/imendez1/python-it-automation-portfolio)
 
+### 🏢 Enterprise IT Operations Portfolio
+
+A hands-on professional portfolio showcasing enterprise IT operations, IT service management (ITSM), infrastructure monitoring, incident management, technical troubleshooting, and service delivery best practices.
+
+**Key Focus Areas:**
+
+- Enterprise IT Operations
+- ITIL 4 and IT Service Management
+- Incident and Problem Management
+- Infrastructure Monitoring
+- Enterprise Print Fleet Management
+- Network Troubleshooting
+- Change and Release Management
+- SLA Management and Operational Reporting
+- Disaster Recovery and Business Continuity
+- Technical Documentation and Operational Runbooks
+
+**Technologies:** ITIL 4, ServiceNow Concepts, HP Web Jetadmin, SNMP, TCP/IP, Windows, Linux, Python, PowerShell, Git, and GitHub.
+
+**Status:** In Development
+
+[View Enterprise IT Operations Portfolio](https://github.com/imendez1/enterprise-it-operations-portfolio)
+
 ---
 
 ## 📋 Future Technical Portfolios
