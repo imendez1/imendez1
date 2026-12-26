@@ -22,6 +22,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 - Python Programming and IT Automation
 - Containerization and Application Deployment
 - Serverless Applications and Event-Driven Architecture
+- AWS Database and Analytics Architecture
 - Infrastructure as Code (IaC)
 
 ### Upcoming Learning Objectives
@@ -58,6 +59,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 | Category | Technologies and Skills |
 | --- | --- |
 | Cloud Computing | AWS, IAM, EC2, VPC, S3, CloudFront, EBS, EFS, ECS, Fargate, Lambda, Step Functions, API Gateway |
+| Database Technologies | Amazon RDS, Amazon DynamoDB, MySQL, Database Replication, Backup and Recovery |
 | Networking | TCP/IP, DNS, DHCP, SNMP, Network Troubleshooting |
 | Operating Systems | Windows, Linux |
 | Programming and Automation | Python, PowerShell, Bash, AWS CLI |
@@ -72,7 +74,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 
 ### ☁️ AWS Cloud Architecture Portfolio
 
-A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, containerization, serverless computing, and event-driven architecture.
+A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, containerization, serverless computing, event-driven architecture, managed databases, and distributed data replication.
 
 **Completed Projects:**
 
@@ -85,6 +87,7 @@ A hands-on portfolio demonstrating practical implementations of AWS cloud archit
 - Project 07 – AWS Block and File Storage
 - Project 08 – AWS Container Deployment with ECS and Fargate
 - Project 09 – AWS Serverless Applications and Event-Driven Architecture
+- Project 10 – AWS Database and Analytics Architecture
 
 **Certification Alignment:** AWS Certified Solutions Architect – Associate (SAA-C03)
 
