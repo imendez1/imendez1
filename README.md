@@ -24,12 +24,14 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 - Serverless Applications and Event-Driven Architecture
 - AWS Database and Analytics Architecture
 - Infrastructure as Code (IaC)
+- Raspberry Pi and Linux Home Lab Engineering
+- Linux System Administration and Infrastructure Management
+- Remote Development and Infrastructure Monitoring
 
 ### Upcoming Learning Objectives
 
 - AWS Certified CloudOps Engineer – Associate (SOA-C03)
 - Cloud Deployment and Operations (WGU D341)
-- Raspberry Pi and Linux Home Lab Engineering
 - Terraform and Ansible
 - DevOps and CI/CD
 - Infrastructure Monitoring and Observability
@@ -61,12 +63,13 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 | Cloud Computing | AWS, IAM, EC2, VPC, S3, CloudFront, EBS, EFS, ECS, Fargate, Lambda, Step Functions, API Gateway |
 | Database Technologies | Amazon RDS, Amazon DynamoDB, MySQL, Database Replication, Backup and Recovery |
 | Networking | TCP/IP, DNS, DHCP, SNMP, Network Troubleshooting |
-| Operating Systems | Windows, Linux |
+| Operating Systems | Windows, Linux, Raspberry Pi OS |
 | Programming and Automation | Python, PowerShell, Bash, AWS CLI |
 | Development Tools | Visual Studio Code, Git, GitHub |
 | Software Testing | Unit Testing, Mocking, Functional Testing |
 | IT Operations | Infrastructure Monitoring, Incident Management, Service Delivery |
 | IT Service Management | ServiceNow, ITIL, Technical Documentation |
+| Home Lab Engineering | Raspberry Pi 400, SSH, Linux Administration, Remote Development, System Monitoring |
 
 ---
 
@@ -133,7 +136,32 @@ A hands-on professional portfolio showcasing enterprise IT operations, IT servic
 
 **Status:** In Development
 
-[View Enterprise IT Operations Portfolio](https://github.com/imendez1/enterprise-it-operations-portfolio)
+🔗 [Explore Enterprise IT Operations Portfolio](https://github.com/imendez1/enterprise-it-operations-portfolio)
+
+### 🍓 Raspberry Pi Projects Portfolio
+
+A hands-on portfolio demonstrating practical implementations of Linux infrastructure, system administration, networking, infrastructure security, automation, and home lab engineering using Raspberry Pi hardware.
+
+**Completed Projects:**
+
+- Project 01 – Raspberry Pi 400 Home Lab Deployment
+
+**Development Focus:**
+
+- Raspberry Pi and Linux infrastructure deployment
+- Linux system administration
+- Network configuration and connectivity
+- Secure remote access using SSH
+- Python programming and infrastructure automation
+- Remote development using Visual Studio Code
+- Git and GitHub integration
+- Infrastructure monitoring and troubleshooting
+- Containerization and self-hosted services
+- IoT and AWS cloud integration
+
+**Technologies:** Raspberry Pi 400, Raspberry Pi OS (64-bit), Linux, Bash, SSH, Python, Visual Studio Code, Git, and GitHub.
+
+🔗 [Explore Raspberry Pi Projects Portfolio](https://github.com/imendez1/raspberry-pi-projects-portfolio)
 
 ---
 
@@ -143,11 +171,9 @@ The following portfolios represent my long-term professional development roadmap
 
 | Portfolio | Development Focus | Status |
 | --- | --- | --- |
-| Raspberry Pi & Home Lab Engineering | Linux, physical infrastructure, self-hosted services, IoT | Planned |
 | AWS CloudOps Engineering | Cloud operations, monitoring, troubleshooting, remediation | Planned |
 | Infrastructure as Code | Terraform, CloudFormation, Ansible | Planned |
 | Network Engineering | Network architecture, routing, switching, security | Planned |
-| Enterprise IT Operations | Infrastructure management, ITIL, service delivery | Planned |
 | DevOps Engineering | Docker, Kubernetes, CI/CD, deployment automation | Planned |
 | Cybersecurity | Infrastructure hardening, security monitoring, compliance | Planned |
 
@@ -162,7 +188,10 @@ My technical projects are developed and tested within personal cloud and local l
 - Visual Studio Code
 - Python Virtual Environments
 - Git and GitHub
-- Personal Raspberry Pi (planned home lab environment)
+- Raspberry Pi 400 Home Lab Environment
+- Raspberry Pi OS (64-bit)
+- SSH and Visual Studio Code Remote Development
+- Linux Terminal and Bash Shell
 
 Each completed project includes relevant technical documentation, implementation details, source code or configuration files, validation results, and lessons learned.
 
