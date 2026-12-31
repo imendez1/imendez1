@@ -70,6 +70,8 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 | IT Operations | Infrastructure Monitoring, Incident Management, Service Delivery |
 | IT Service Management | ServiceNow, ITIL, Technical Documentation |
 | Home Lab Engineering | Raspberry Pi 400, SSH, Linux Administration, Remote Development, System Monitoring |
+| Infrastructure as Code | AWS CloudFormation, Nested Stacks, Change Sets, YAML |
+| Cloud Operations and Management | AWS Elastic Beanstalk, AWS Config, AWS Systems Manager, SSM Parameter Store, AWS Secrets Manager, Automated Remediation |
 
 ---
 
@@ -77,7 +79,7 @@ My professional goal is to transition into Cloud Engineering, Cloud Operations, 
 
 ### ☁️ AWS Cloud Architecture Portfolio
 
-A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, containerization, serverless computing, event-driven architecture, managed databases, and distributed data replication.
+A hands-on portfolio demonstrating practical implementations of AWS cloud architecture, infrastructure deployment, networking, security, scalability, storage, containerization, serverless computing, event-driven architecture, managed databases, distributed data replication, Infrastructure as Code (IaC), application deployment, configuration management, and automated security remediation.
 
 **Completed Projects:**
 
@@ -91,6 +93,7 @@ A hands-on portfolio demonstrating practical implementations of AWS cloud archit
 - Project 08 – AWS Container Deployment with ECS and Fargate
 - Project 09 – AWS Serverless Applications and Event-Driven Architecture
 - Project 10 – AWS Database and Analytics Architecture
+- Project 11 – AWS Deployment, Infrastructure as Code, and Management
 
 **Certification Alignment:** AWS Certified Solutions Architect – Associate (SAA-C03)
 
